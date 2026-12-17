@@ -1507,7 +1507,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4020,
         4021,
         4022,
@@ -1516,14 +1516,14 @@
         3021,
         3022,
         3023,
-        270,
-        271,
-        272,
-        273,
-        240,
-        241,
-        242,
-        243
+        210,
+        211,
+        212,
+        213,
+        170,
+        171,
+        172,
+        173
       ],
       "ParcelAmount": [
         400,
@@ -1573,7 +1573,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4030,
         4031,
         4032,
@@ -1582,14 +1582,14 @@
         3031,
         3032,
         3033,
+        180,
+        181,
+        182,
+        183,
         240,
         241,
         242,
-        243,
-        270,
-        271,
-        272,
-        273
+        243
       ],
       "ParcelAmount": [
         400,
@@ -1639,7 +1639,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4050,
         4051,
         4052,
@@ -1648,14 +1648,14 @@
         3051,
         3052,
         3053,
-        120,
-        121,
-        122,
-        123,
         190,
         191,
         192,
-        193
+        193,
+        230,
+        231,
+        232,
+        233
       ],
       "ParcelAmount": [
         400,
@@ -3373,7 +3373,7 @@
       "Price": 15600,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Currency",
@@ -3967,7 +3967,7 @@
       "Price": 9800,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Item",
@@ -5171,8 +5171,8 @@
       "ParcelId": [
         2,
         5997,
-        5103,
-        5022
+        5101,
+        5004
       ],
       "ParcelAmount": [
         800,
@@ -5198,8 +5198,8 @@
       "ParcelId": [
         2,
         5997,
-        5102,
-        5002
+        5106,
+        5006
       ],
       "ParcelAmount": [
         800,
@@ -5383,14 +5383,14 @@
         3101,
         3102,
         3103,
-        250,
-        251,
-        252,
-        253,
-        200,
-        201,
-        202,
-        203
+        220,
+        221,
+        222,
+        223,
+        100,
+        101,
+        102,
+        103
       ],
       "ParcelAmount": [
         400,
@@ -5476,6 +5476,24 @@
         45,
         40,
         15
+      ]
+    },
+    {
+      "Id": 1651,
+      "ProductId": "com.yostarcn.bluearchive.SelectPickup_Selection",
+      "StoreType": "GooglePlay",
+      "Price": 9800,
+      "PriceReference": "",
+      "PurchasePeriodType": "None",
+      "PurchasePeriodLimit": 1,
+      "ParcelType": [
+        "Item"
+      ],
+      "ParcelId": [
+        12000100
+      ],
+      "ParcelAmount": [
+        1
       ]
     },
     {
@@ -6985,7 +7003,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4020,
         4021,
         4022,
@@ -6994,14 +7012,14 @@
         3021,
         3022,
         3023,
-        270,
-        271,
-        272,
-        273,
-        240,
-        241,
-        242,
-        243
+        210,
+        211,
+        212,
+        213,
+        170,
+        171,
+        172,
+        173
       ],
       "ParcelAmount": [
         400,
@@ -7051,7 +7069,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4030,
         4031,
         4032,
@@ -7060,14 +7078,14 @@
         3031,
         3032,
         3033,
+        180,
+        181,
+        182,
+        183,
         240,
         241,
         242,
-        243,
-        270,
-        271,
-        272,
-        273
+        243
       ],
       "ParcelAmount": [
         400,
@@ -7117,7 +7135,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4050,
         4051,
         4052,
@@ -7126,14 +7144,14 @@
         3051,
         3052,
         3053,
-        120,
-        121,
-        122,
-        123,
         190,
         191,
         192,
-        193
+        193,
+        230,
+        231,
+        232,
+        233
       ],
       "ParcelAmount": [
         400,
@@ -8851,7 +8869,7 @@
       "Price": 15600,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Currency",
@@ -9445,7 +9463,7 @@
       "Price": 9800,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Item",
@@ -10649,8 +10667,8 @@
       "ParcelId": [
         2,
         5997,
-        5103,
-        5022
+        5101,
+        5004
       ],
       "ParcelAmount": [
         800,
@@ -10676,8 +10694,8 @@
       "ParcelId": [
         2,
         5997,
-        5102,
-        5002
+        5106,
+        5006
       ],
       "ParcelAmount": [
         800,
@@ -10861,14 +10879,14 @@
         3101,
         3102,
         3103,
-        250,
-        251,
-        252,
-        253,
-        200,
-        201,
-        202,
-        203
+        220,
+        221,
+        222,
+        223,
+        100,
+        101,
+        102,
+        103
       ],
       "ParcelAmount": [
         400,
@@ -10954,6 +10972,24 @@
         45,
         40,
         15
+      ]
+    },
+    {
+      "Id": 5651,
+      "ProductId": "com.yostarcn.bluearchive.SelectPickup_Selection",
+      "StoreType": "AppStore",
+      "Price": 9800,
+      "PriceReference": "",
+      "PurchasePeriodType": "None",
+      "PurchasePeriodLimit": 1,
+      "ParcelType": [
+        "Item"
+      ],
+      "ParcelId": [
+        12000100
+      ],
+      "ParcelAmount": [
+        1
       ]
     },
     {
@@ -12463,7 +12499,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4020,
         4021,
         4022,
@@ -12472,14 +12508,14 @@
         3021,
         3022,
         3023,
-        270,
-        271,
-        272,
-        273,
-        240,
-        241,
-        242,
-        243
+        210,
+        211,
+        212,
+        213,
+        170,
+        171,
+        172,
+        173
       ],
       "ParcelAmount": [
         400,
@@ -12529,7 +12565,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4030,
         4031,
         4032,
@@ -12538,14 +12574,14 @@
         3031,
         3032,
         3033,
+        180,
+        181,
+        182,
+        183,
         240,
         241,
         242,
-        243,
-        270,
-        271,
-        272,
-        273
+        243
       ],
       "ParcelAmount": [
         400,
@@ -12595,7 +12631,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4050,
         4051,
         4052,
@@ -12604,14 +12640,14 @@
         3051,
         3052,
         3053,
-        120,
-        121,
-        122,
-        123,
         190,
         191,
         192,
-        193
+        193,
+        230,
+        231,
+        232,
+        233
       ],
       "ParcelAmount": [
         400,
@@ -14329,7 +14365,7 @@
       "Price": 15600,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Currency",
@@ -14923,7 +14959,7 @@
       "Price": 9800,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Item",
@@ -16127,8 +16163,8 @@
       "ParcelId": [
         2,
         5997,
-        5103,
-        5022
+        5101,
+        5004
       ],
       "ParcelAmount": [
         800,
@@ -16154,8 +16190,8 @@
       "ParcelId": [
         2,
         5997,
-        5102,
-        5002
+        5106,
+        5006
       ],
       "ParcelAmount": [
         800,
@@ -16339,14 +16375,14 @@
         3101,
         3102,
         3103,
-        250,
-        251,
-        252,
-        253,
-        200,
-        201,
-        202,
-        203
+        220,
+        221,
+        222,
+        223,
+        100,
+        101,
+        102,
+        103
       ],
       "ParcelAmount": [
         400,
@@ -16432,6 +16468,24 @@
         45,
         40,
         15
+      ]
+    },
+    {
+      "Id": 8651,
+      "ProductId": "com.yostarcn.bluearchive.SelectPickup_Selection",
+      "StoreType": "Harmony",
+      "Price": 9800,
+      "PriceReference": "",
+      "PurchasePeriodType": "None",
+      "PurchasePeriodLimit": 1,
+      "ParcelType": [
+        "Item"
+      ],
+      "ParcelId": [
+        12000100
+      ],
+      "ParcelAmount": [
+        1
       ]
     },
     {
@@ -17941,7 +17995,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4020,
         4021,
         4022,
@@ -17950,14 +18004,14 @@
         3021,
         3022,
         3023,
-        270,
-        271,
-        272,
-        273,
-        240,
-        241,
-        242,
-        243
+        210,
+        211,
+        212,
+        213,
+        170,
+        171,
+        172,
+        173
       ],
       "ParcelAmount": [
         400,
@@ -18007,7 +18061,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4030,
         4031,
         4032,
@@ -18016,14 +18070,14 @@
         3031,
         3032,
         3033,
+        180,
+        181,
+        182,
+        183,
         240,
         241,
         242,
-        243,
-        270,
-        271,
-        272,
-        273
+        243
       ],
       "ParcelAmount": [
         400,
@@ -18073,7 +18127,7 @@
         "Item"
       ],
       "ParcelId": [
-        2,
+        3,
         4050,
         4051,
         4052,
@@ -18082,14 +18136,14 @@
         3051,
         3052,
         3053,
-        120,
-        121,
-        122,
-        123,
         190,
         191,
         192,
-        193
+        193,
+        230,
+        231,
+        232,
+        233
       ],
       "ParcelAmount": [
         400,
@@ -19636,7 +19690,7 @@
       "Price": 14800,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Currency",
@@ -20230,7 +20284,7 @@
       "Price": 9300,
       "PriceReference": "",
       "PurchasePeriodType": "None",
-      "PurchasePeriodLimit": 3,
+      "PurchasePeriodLimit": 5,
       "ParcelType": [
         "Currency",
         "Item",
@@ -21434,8 +21488,8 @@
       "ParcelId": [
         2,
         5997,
-        5103,
-        5022
+        5101,
+        5004
       ],
       "ParcelAmount": [
         800,
@@ -21461,8 +21515,8 @@
       "ParcelId": [
         2,
         5997,
-        5102,
-        5002
+        5106,
+        5006
       ],
       "ParcelAmount": [
         800,
@@ -21646,14 +21700,14 @@
         3101,
         3102,
         3103,
-        250,
-        251,
-        252,
-        253,
-        200,
-        201,
-        202,
-        203
+        220,
+        221,
+        222,
+        223,
+        100,
+        101,
+        102,
+        103
       ],
       "ParcelAmount": [
         400,
@@ -21739,6 +21793,24 @@
         45,
         40,
         15
+      ]
+    },
+    {
+      "Id": 101651,
+      "ProductId": "com.yostarcn.bluearchive.SelectPickup_Selection",
+      "StoreType": "PaymentCenter",
+      "Price": 9800,
+      "PriceReference": "",
+      "PurchasePeriodType": "None",
+      "PurchasePeriodLimit": 1,
+      "ParcelType": [
+        "Item"
+      ],
+      "ParcelId": [
+        12000100
+      ],
+      "ParcelAmount": [
+        1
       ]
     }
   ]
